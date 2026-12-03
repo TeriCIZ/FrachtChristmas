@@ -377,7 +377,7 @@ $("w-next").addEventListener('click',()=>{
 });
 $("f-again").addEventListener('click',()=>{opened=[];cur=-1;seen=false;boxes.forEach(b=>b.classList.remove('done'));$("final").classList.remove('show');render()});
 document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>{lang=b.dataset.l;try{localStorage.setItem('gem-lang',lang)}catch(e){}render()}));
-const DEF="";/* privzeto osebno voščilo, ko povezava nima kode */
+const DEF="fracht";/* privzeto osebno voščilo, ko povezava nima kode */
 const h=location.hash.slice(1).toLowerCase();me=P[h]||P[DEF]||null;
 if(!me){try{const s=localStorage.getItem('gem-lang');if(s&&T[s])lang=s}catch(e){}}
 if(T[h])lang=h;
